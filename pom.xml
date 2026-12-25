@@ -5,7 +5,7 @@
     <parent>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-starter-parent</artifactId>
-        <version>4.2.0</version>
+        <version>4.2.1</version>
         <relativePath/> <!-- lookup parent from repository -->
     </parent>
     <groupId>dev.hashmark</groupId>
@@ -32,7 +32,7 @@
         <java.version>25</java.version>
         <maven.compiler.release>${java.version}</maven.compiler.release>
         <resilience4j.version>2.4.0</resilience4j.version>
-        <shedlock.version>7.12.0</shedlock.version>
+        <shedlock.version>7.13.0</shedlock.version>
     </properties>
     <dependencies>
         <dependency>
@@ -103,7 +103,7 @@
         <dependency>
             <groupId>io.sentry</groupId>
             <artifactId>sentry-spring-boot-4-starter</artifactId>
-            <version>8.68.0</version>
+            <version>8.69.1</version>
         </dependency>
         <!-- Boot 4: Flyway otomatik yapılandırması ayrı modülde; yalnızca flyway-core yetmez -->
         <dependency>
